@@ -1,6 +1,6 @@
 # All equality cases of the Alexandrov–Fenchel inequality for arbitrary compact convex bodies
 
-Paper: *All equality cases of the Alexandrov–Fenchel inequality for arbitrary compact convex bodies* (link to be added).
+Paper: *All equality cases of the Alexandrov–Fenchel inequality for arbitrary compact convex bodies* ([doi:10.5281/zenodo.24700033](https://doi.org/10.5281/zenodo.24700033)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 
